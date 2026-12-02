@@ -1,16 +1,17 @@
 import { Helmet } from 'react-helmet-async';
 import MainLayout from '@/components/layout/MainLayout';
 import HeroSection from '@/components/sections/HeroSection';
-import TrustedBySection from '@/components/sections/TrustedBySection';
-import AboutSection from '@/components/sections/AboutSection';
+import TrustStatementsSection from '@/components/sections/TrustStatementsSection';
 import ServicesSection from '@/components/sections/ServicesSection';
-import WhyChooseUsSection from '@/components/sections/WhyChooseUsSection';
-import ProcessSection from '@/components/sections/ProcessSection';
-import PortfolioSection from '@/components/sections/PortfolioSection';
-import TestimonialsSection from '@/components/sections/TestimonialsSection';
-import BlogSection from '@/components/sections/BlogSection';
-import CTABannerSection from '@/components/sections/CTABannerSection';
-import ContactSection from '@/components/sections/ContactSection';
+import AboutSection from '@/components/sections/AboutSection';
+import TargetClientsSection from '@/components/sections/TargetClientsSection';
+import BenefitsSection from '@/components/sections/BenefitsSection';
+import TestimonialHighlightSection from '@/components/sections/TestimonialHighlightSection';
+import TrustExpertiseSection from '@/components/sections/TrustExpertiseSection';
+import CaseStudiesSection from '@/components/sections/CaseStudiesSection';
+import CTASection from '@/components/sections/CTASection';
+import TrustedBySection from '@/components/sections/TrustedBySection';
+import NewsSection from '@/components/sections/NewsSection';
 
 export default function HomePage(): JSX.Element {
   return (
@@ -26,16 +27,17 @@ export default function HomePage(): JSX.Element {
 
       <MainLayout>
         <HeroSection />
-        <TrustedBySection />
-        <AboutSection />
+        <TrustStatementsSection />
         <ServicesSection />
-        <WhyChooseUsSection />
-        <ProcessSection />
-        <PortfolioSection />
-        <TestimonialsSection />
-        <BlogSection />
-        <CTABannerSection />
-        <ContactSection />
+        <AboutSection />
+        <TargetClientsSection />
+        <BenefitsSection />
+        <TestimonialHighlightSection />
+        <TrustExpertiseSection />
+        <CaseStudiesSection />
+        <CTASection />
+        <TrustedBySection />
+        <NewsSection />
       </MainLayout>
     </>
   );

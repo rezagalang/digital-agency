@@ -1,7 +1,102 @@
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        // Primary colors - The7 inspired
+        'primary-dark': '#0F0F0F',
+        'primary-black': '#1A1A1A',
+        'primary-blue': '#0066FF',
+        'primary-blue-dark': '#0052CC',
+        'primary-blue-light': '#0073E6',
+
+        // Neutrals
+        'neutral-dark': '#000000',
+        'neutral-900': '#1A1A1A',
+        'neutral-800': '#333333',
+        'neutral-700': '#404040',
+        'neutral-600': '#666666',
+        'neutral-500': '#757575',
+        'neutral-400': '#999999',
+        'neutral-300': '#CCCCCC',
+        'neutral-200': '#DDDDDD',
+        'neutral-100': '#E0E0E0',
+        'neutral-50': '#F5F5F5',
+        'neutral-white': '#FFFFFF',
+        'neutral-off-white': '#FAFAFA',
+
+        // Status colors
+        'status-success': '#10B981',
+        'status-warning': '#F59E0B',
+        'status-error': '#EF4444',
+        'status-info': '#3B82F6',
+      },
+      fontSize: {
+        // Heading sizes
+        'h1': ['56px', { lineHeight: '1.2', fontWeight: '700' }],
+        'h1-mobile': ['40px', { lineHeight: '1.2', fontWeight: '700' }],
+        'h2': ['42px', { lineHeight: '1.2', fontWeight: '700' }],
+        'h2-mobile': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
+        'h3': ['32px', { lineHeight: '1.2', fontWeight: '600' }],
+        'h3-mobile': ['28px', { lineHeight: '1.2', fontWeight: '600' }],
+        'h4': ['24px', { lineHeight: '1.3', fontWeight: '600' }],
+        'h4-mobile': ['20px', { lineHeight: '1.3', fontWeight: '600' }],
+        'h5': ['20px', { lineHeight: '1.4', fontWeight: '600' }],
+        'h5-mobile': ['18px', { lineHeight: '1.4', fontWeight: '600' }],
+        'h6': ['16px', { lineHeight: '1.5', fontWeight: '600' }],
+        'body': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-mobile': ['15px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-xs': ['13px', { lineHeight: '1.5', fontWeight: '400' }],
+        'caption': ['12px', { lineHeight: '1.4', fontWeight: '400' }],
+      },
+      fontWeight: {
+        '300': '300',
+        '400': '400',
+        '500': '500',
+        '600': '600',
+        '700': '700',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+        '4xl': '64px',
+        '5xl': '80px',
+      },
+      borderRadius: {
+        'xs': '2px',
+        'sm': '4px',
+        'base': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      boxShadow: {
+        'xs': '0 2px 4px rgba(0, 0, 0, 0.1)',
+        'sm': '0 2px 8px rgba(0, 0, 0, 0.1)',
+        'md': '0 4px 12px rgba(0, 0, 0, 0.12)',
+        'lg': '0 10px 30px rgba(0, 0, 0, 0.15)',
+        'xl': '0 20px 50px rgba(0, 0, 0, 0.2)',
+        'hover': '0 10px 30px rgba(0, 0, 0, 0.15)',
+      },
+      maxWidth: {
+        'container': '1280px',
+        'container-sm': '1200px',
+      },
+      transitionDuration: {
+        '250': '250ms',
+        '300': '300ms',
+      },
+      transitionTimingFunction: {
+        'smooth': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
   },
   plugins: [],
 }

@@ -17,20 +17,23 @@ export default function Button({
   ...props
 }: ButtonProps): JSX.Element {
   const baseStyles =
-    'font-semibold rounded-lg transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed inline-flex items-center justify-center gap-2';
+    'font-semibold rounded-base transition-all duration-300 ease-smooth focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-50 disabled:cursor-not-allowed inline-flex items-center justify-center gap-2 whitespace-nowrap';
 
   const variants = {
     primary:
-      'bg-gradient-to-r from-[#101B35] to-[#1a2d52] text-white hover:shadow-lg hover:scale-105 focus:ring-blue-500',
-    secondary: 'bg-[#3563F6] text-white hover:bg-blue-700 hover:shadow-lg focus:ring-blue-500',
-    outline: 'border-2 border-[#101B35] text-[#101B35] hover:bg-[#101B35] hover:text-white',
-    ghost: 'text-[#101B35] hover:bg-gray-100',
+      'bg-primary-blue text-neutral-white hover:bg-primary-blue-dark focus-visible:outline-primary-blue shadow-sm hover:shadow-md',
+    secondary:
+      'bg-neutral-off-white text-primary-blue border border-neutral-100 hover:bg-neutral-50 hover:border-primary-blue focus-visible:outline-primary-blue',
+    outline:
+      'bg-transparent text-primary-blue border-2 border-primary-blue hover:bg-primary-blue hover:text-neutral-white focus-visible:outline-primary-blue',
+    ghost:
+      'text-primary-blue bg-transparent hover:bg-neutral-50 focus-visible:outline-primary-blue',
   };
 
   const sizes = {
-    sm: 'px-4 py-2 text-sm',
-    md: 'px-6 py-3 text-base',
-    lg: 'px-8 py-4 text-lg',
+    sm: 'px-lg py-sm text-body-sm',
+    md: 'px-xl py-md text-body-sm',
+    lg: 'px-2xl py-lg text-body',
   };
 
   return (
